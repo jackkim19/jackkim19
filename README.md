@@ -9,7 +9,5 @@ This page will continue to be updated as I continue updating.
 ## Featured projects
 - Will be updated
 
-##
-
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/jackiekim19/) · [Email](jackiekim1994@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jackiekim19/) · [Email](mailto:jackiekim1994@gmail.com)
