@@ -12,4 +12,4 @@ This page will continue to be updated as I continue updating.
 ##
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/jackiekim19/) · jackiekim1994@gmail.com
+[LinkedIn](https://www.linkedin.com/in/jackiekim19/) · [Email](jackiekim1994@gmail.com)
